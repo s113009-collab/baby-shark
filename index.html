@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>格鬥遊戲</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- 遊戲畫面 -->
+        <div class="game-screen">
+            <div id="stars-container"></div>
+            <!-- 血條和計時器 -->
+            <div class="hud">
+                <div id="player-hearts" class="hearts-container"></div>
+                <div class="special-meter-container">
+                    <div id="player-special-meter" class="special-meter"></div>
+                </div>
+                <div id="playerScore" class="score">0</div>
+                <div id="timer" class="timer">60</div>
+                <div id="enemyScore" class="score">0</div>
+                <div id="enemy-hearts" class="hearts-container"></div>
+                <div class="special-meter-container">
+                    <div id="enemy-special-meter" class="special-meter"></div>
+                </div>
+            </div>
+            <div id="displayText" class="display-text"></div>
+            <canvas></canvas>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
